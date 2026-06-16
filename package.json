@@ -1,0 +1,14 @@
+{
+  "name": "aquasmart-ai",
+  "version": "1.0.0",
+  "description": "AquaSmart AI - Sustainable Water Advisor & Conservation Platform for 1M1B IBM SkillsBuild Internship",
+  "scripts": {
+    "dev": "vite --port 3000",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "jimp": "^1.6.1",
+    "vite": "^5.2.0"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "policy-1",
+    "title": "WHO Drinking Water Quality Guidelines",
+    "category": "Water Safety",
+    "content": "The World Health Organization (WHO) specifies that safe drinking water should have a pH range of 6.5 to 8.5. Turbidity should ideally be below 1 NTU, and under 5 NTU at most. Excess turbidity can harbor pathogens. Critical chemical thresholds include Arsenic < 0.01 mg/L, Lead < 0.01 mg/L, and Fluoride < 1.5 mg/L. Microorganisms like E. coli must be completely absent (0 CFU per 100ml) to ensure safety."
+  },
+  {
+    "id": "policy-2",
+    "title": "Rainwater Harvesting Regulations & Standards",
+    "category": "Conservation",
+    "content": "Rainwater harvesting involves collecting and storing rain from rooftops or catchments. Guidelines state that the initial runoff (first flush) must be diverted to avoid contamination from atmospheric dust and bird droppings. Filters (gravel, sand, and charcoal) are required before storage. Recharge wells must maintain at least a 3-meter safety distance above the local groundwater table to prevent contamination."
+  },
+  {
+    "id": "policy-3",
+    "title": "SDG Target 6.1 & 6.2: Universal Clean Water and Sanitation",
+    "category": "SDG 6",
+    "content": "SDG Target 6.1 aims to achieve universal and equitable access to safe and affordable drinking water for all by 2030. Target 6.2 focuses on achieving access to adequate and equitable sanitation and hygiene, paying special attention to the needs of women, girls, and those in vulnerable situations. Monitoring relies on household water testing protocols and safety plans."
+  },
+  {
+    "id": "policy-4",
+    "title": "SDG Target 6.3 & 6.4: Water Quality & Use Efficiency",
+    "category": "SDG 6",
+    "content": "SDG Target 6.3 aims to improve water quality by reducing pollution, eliminating dumping, minimizing release of hazardous chemicals, halving the proportion of untreated wastewater, and substantially increasing recycling. Target 6.4 targets a substantial increase in water-use efficiency across all sectors to address water scarcity."
+  },
+  {
+    "id": "policy-5",
+    "title": "Agricultural Wastewater Reuse Guidelines",
+    "category": "Agriculture",
+    "content": "Using recycled wastewater for agricultural irrigation helps conserve fresh water resources. For unrestricted food crops (crops consumed raw), the water must undergo advanced tertiary treatment (filtration and disinfection) with turbidity < 2 NTU and no detectable fecal coliforms. For restricted crops (processed or non-food), secondary biological treatment is acceptable."
+  },
+  {
+    "id": "policy-6",
+    "title": "Graywater Recycling for Urban Buildings",
+    "category": "Conservation",
+    "content": "Graywater includes wastewater from baths, showers, washing machines, and handwashing sinks (excluding toilet blackwater). When treated properly with simple sand filters or reed beds, graywater can be safely recycled for toilet flushing and garden irrigation. Direct storage of untreated graywater is restricted to 24 hours to prevent odor and bacterial proliferation."
+  }
+]
