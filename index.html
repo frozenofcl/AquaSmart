@@ -3,705 +3,556 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AquaSmart AI - Sustainable Water Advisor & Conservation Platform</title>
+  <title>AquaSmart AI - Sustainable Water Control Center</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <!-- Vanilla CSS Stylesheet -->
+  <!-- Core Stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Header Section with Branding & Tabs -->
-  <header>
-    <div class="brand">
-      <div class="brand-logo">
-        <i class="fas fa-droplet" style="color: #ffffff; font-size: 1.2rem; z-index: 2;"></i>
-      </div>
-      <div class="brand-text">
-        <h1>AquaSmart AI</h1>
-        <span>Water Sustainability Advisor</span>
-      </div>
-    </div>
+  <!-- Dashboard Container -->
+  <div class="dashboard-wrapper">
     
-    <nav class="nav-tabs">
-      <button class="tab-btn active" data-tab="dashboard">
-        <i class="fas fa-chart-line"></i> Dashboard
-      </button>
-      <button class="tab-btn" data-tab="diagnostics">
-        <i class="fas fa-microchip"></i> Diagnostics
-      </button>
-      <button class="tab-btn" data-tab="footprint">
-        <i class="fas fa-calculator"></i> Footprint
-      </button>
-      <button class="tab-btn" data-tab="rag">
-        <i class="fas fa-search-dollar" style="transform: rotate(15deg);"></i> RAG Policy
-      </button>
-      <button class="tab-btn" data-tab="workspace">
-        <i class="fas fa-briefcase"></i> PPT Workspace
-      </button>
-    </nav>
-
-    <div class="sdg-badge">
-      <span class="sdg-color-box"></span>
-      <span>SDG 6: Clean Water</span>
-    </div>
-  </header>
-
-  <!-- Main Workstation Viewports -->
-  <main>
-    
-    <!-- 1. DASHBOARD VIEWPORT -->
-    <section id="dashboard-tab" class="tab-content active slide-page">
-      <div class="slide-header">
-        <h2 class="slide-title">AquaSmart AI - Water Sustainability Platform</h2>
-        <span class="slide-subtitle">Slide 1: Title & Identity</span>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">
+          <i class="fas fa-droplet text-cyan"></i>
+        </div>
+        <div class="brand-text">
+          <h1>AquaSmart AI</h1>
+          <span>Water Advisor Console</span>
+        </div>
       </div>
-      <div class="slide-body">
-        <div class="grid-main-sidebar">
-        <!-- Dashboard Left: Summary Stats & Logging -->
-        <div class="glass-card" style="display: flex; flex-direction: column; justify-content: space-between;">
-          <div>
-            <p class="card-description">
-              Observe and log local daily water-saving activities. By tracking cumulative conservation metrics, communities can align directly with **SDG Target 6.4** to reduce absolute water scarcity.
-            </p>
+      
+      <nav class="sidebar-nav">
+        <button class="nav-btn active" data-tab="dashboard">
+          <i class="fas fa-chart-pie"></i>
+          <span>Overview Dashboard</span>
+        </button>
+        <button class="nav-btn" data-tab="diagnostics">
+          <i class="fas fa-flask-vial"></i>
+          <span>AI Diagnostics</span>
+        </button>
+        <button class="nav-btn" data-tab="footprint">
+          <i class="fas fa-calculator"></i>
+          <span>Usage Optimizer</span>
+        </button>
+        <button class="nav-btn" data-tab="rag">
+          <i class="fas fa-microchip"></i>
+          <span>RAG Policy Search</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sdg-badge">
+          <div class="sdg-color-box"></div>
+          <span>SDG 6: Clean Water</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Area -->
+    <main class="main-content">
+      
+      <!-- Top Bar Welcome / Status Header -->
+      <header class="top-bar">
+        <div class="top-bar-left">
+          <h2>AquaSmart Command Console</h2>
+          <p class="welcome-text">Sustainable Water Monitor &bull; active</p>
+        </div>
+        <div class="top-bar-right">
+          <div class="user-profile">
+            <div class="user-avatar">
+              <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="user-info">
+              <span class="user-name">Rebekkha & Sabareesh G</span>
+              <span class="user-role">Sustainability Advisors</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Panel Viewports -->
+      <div class="panel-container">
+        
+        <!-- 1. OVERVIEW DASHBOARD PANEL -->
+        <section id="dashboard-tab" class="tab-content active">
+          
+          <div class="welcome-banner">
+            <div class="banner-body">
+              <h3>Empowering Water Conservation Through AI</h3>
+              <p>Observe local daily water-saving activities. By tracking and registering conservation logs, communities can align directly with <strong>UN SDG Target 6.4</strong> to mitigate absolute water scarcity stresses.</p>
+            </div>
+          </div>
+
+          <div class="grid-main-sidebar">
             
-            <div class="stats-container">
-              <div class="stat-item saving">
-                <div class="stat-label">Logged Savings</div>
-                <div class="stat-val" id="total-saved-val">0 <span>Liters</span></div>
-                <div class="stat-label" style="font-size: 0.7rem;" id="total-saved-desc">No actions logged yet.</div>
+            <!-- Dashboard Main Area: Reservoir and Actions -->
+            <div class="dashboard-core">
+              <div class="glass-card reservoir-card">
+                <div class="card-header">
+                  <h3 class="card-title"><i class="fas fa-water"></i> Conservation Reservoir</h3>
+                  <span class="badge badge-glow">Community Pool</span>
+                </div>
+                <div class="reservoir-display">
+                  <div class="water-tank-wrapper">
+                    <div class="water-tank">
+                      <div class="water" id="water-level">
+                        <div class="wave"></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="stats-container">
+                    <div class="stat-item saving">
+                      <div class="stat-label">Logged Savings</div>
+                      <div class="stat-val" id="total-saved-val">0 <span>Liters</span></div>
+                      <div class="stat-label-desc" id="total-saved-desc">No actions logged yet.</div>
+                    </div>
+                    <div class="stat-item">
+                      <div class="stat-label">System State</div>
+                      <div class="stat-val text-green">Active</div>
+                      <div class="stat-label-desc">Simulating IBM Granite model</div>
+                    </div>
+                  </div>
+                </div>
               </div>
-              <div class="stat-item">
-                <div class="stat-label">System State</div>
-                <div class="stat-val" style="color: var(--primary);">Active</div>
-                <div class="stat-label" style="font-size: 0.7rem;">Simulating IBM Granite</div>
+
+              <div class="glass-card actions-card">
+                <h3 class="card-title"><i class="fas fa-circle-plus"></i> Log Conservation Actions</h3>
+                <p class="card-description">Click actions you have completed today to update the virtual conservation reservoir:</p>
+                
+                <div class="action-grid">
+                  <button class="quick-log-btn" data-action="Shortened shower by 3 minutes" data-liters="30">
+                    <span class="btn-left"><i class="fas fa-shower text-blue"></i> Shortened shower (saves 3 mins)</span>
+                    <span class="liters-added">+30L</span>
+                  </button>
+                  <button class="quick-log-btn" data-action="Fixed a leaking toilet/faucet" data-liters="20">
+                    <span class="btn-left"><i class="fas fa-screwdriver-wrench text-amber"></i> Fixed dripping leak</span>
+                    <span class="liters-added">+20L</span>
+                  </button>
+                  <button class="quick-log-btn" data-action="Recycled graywater for toilet flush" data-liters="25">
+                    <span class="btn-left"><i class="fas fa-recycle text-green"></i> Reused graywater for flushing</span>
+                    <span class="liters-added">+25L</span>
+                  </button>
+                  <button class="quick-log-btn" data-action="Harvested rainwater for gardens" data-liters="50">
+                    <span class="btn-left"><i class="fas fa-cloud-rain text-cyan"></i> Rainwater for gardening</span>
+                    <span class="liters-added">+50L</span>
+                  </button>
+                </div>
               </div>
             </div>
+
+            <!-- Dashboard Sidebar Area: Activity and Target Segments -->
+            <div class="dashboard-sidebar">
+              <div class="glass-card flex-1">
+                <h3 class="card-title"><i class="fas fa-clock-rotate-left"></i> Live Activity Feed</h3>
+                <div class="log-list" id="log-list">
+                  <!-- Dynamically populated -->
+                </div>
+              </div>
+
+              <div class="glass-card">
+                <h3 class="card-title"><i class="fas fa-users-viewfinder"></i> Target Demographics</h3>
+                <div class="demographics-list">
+                  <div class="accent-card">
+                    <strong>Rural Households</strong>
+                    <span class="subtext">Farming families reliant on shallow wells prone to pesticide leakage.</span>
+                  </div>
+                  <div class="accent-card">
+                    <strong>Urban Apartments</strong>
+                    <span class="subtext">Dwellers using overhead tanks prone to microbial growth.</span>
+                  </div>
+                  <div class="accent-card">
+                    <strong>Domestic Consumers</strong>
+                    <span class="subtext">Residential users lacking daily usage and efficiency awareness.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- 2. AI DIAGNOSTICS PANEL -->
+        <section id="diagnostics-tab" class="tab-content">
+          
+          <div class="welcome-banner text-cyan">
+            <div class="banner-body">
+              <h3>AI Water Quality Diagnostic Simulator</h3>
+              <p>Simulate chemical and microbiological metrics to run diagnostics against global standards. Inputs are processed through a structured template representing an IBM Granite AI model.</p>
+            </div>
+          </div>
+
+          <div class="grid-main-sidebar">
             
-            <h3 class="card-title">Log Local Conservation Action</h3>
-            <p class="card-description" style="margin-bottom: 0.75rem; font-size: 0.85rem;">
-              Click below to log actions you've completed today to conserve or safely recycle water:
-            </p>
+            <!-- Diagnostics Left Panel -->
+            <div class="glass-card">
+              <h3 class="card-title"><i class="fas fa-sliders"></i> Adjust Testing Parameters</h3>
+              
+              <div class="form-section">
+                
+                <div class="preset-section">
+                  <label>Sample Profile Presets</label>
+                  <div class="preset-grid">
+                    <button class="preset-btn active" data-preset="clean">Clean Drinking</button>
+                    <button class="preset-btn" data-preset="municipal_turbid">Turbid Tap</button>
+                    <button class="preset-btn" data-preset="industrial_acid">Industrial Acid</button>
+                    <button class="preset-btn" data-preset="rural_well">Rural Well</button>
+                  </div>
+                </div>
+
+                <div class="scanner-preview-row">
+                  <div class="vial-wrapper">
+                    <label>Multimodal Visual Scan</label>
+                    <div class="vial-container">
+                      <div class="vial-fluid" id="vial-fluid-fill"></div>
+                      <div class="vial-reflection"></div>
+                      <div class="vial-cap"></div>
+                    </div>
+                    <span class="vial-label" id="vial-color-label">Clear water</span>
+                  </div>
+                  
+                  <div class="image-select-wrapper">
+                    <label>Spectroscopic Sample Color</label>
+                    <div class="image-options">
+                      <div class="image-sample active" data-sample="clean" style="background-image: linear-gradient(180deg, rgba(88,166,255,0.7), rgba(88,166,255,0.2));"></div>
+                      <div class="image-sample" data-sample="municipal_turbid" style="background-image: linear-gradient(180deg, rgba(227,179,65,0.7), rgba(227,179,65,0.2));"></div>
+                      <div class="image-sample" data-sample="industrial_acid" style="background-image: linear-gradient(180deg, rgba(255,123,114,0.7), rgba(255,123,114,0.2));"></div>
+                      <div class="image-sample" data-sample="rural_well" style="background-image: linear-gradient(180deg, rgba(141,110,29,0.7), rgba(141,110,29,0.2));"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sliders-grid">
+                  <div class="form-group">
+                    <div class="label-row">
+                      <label for="diag-ph">pH Level</label>
+                      <span class="range-val" id="diag-ph-val">7.2</span>
+                    </div>
+                    <input type="range" id="diag-ph" min="3.0" max="11.0" step="0.1" value="7.2">
+                    <span class="input-info">WHO Standard: 6.5 - 8.5</span>
+                  </div>
+
+                  <div class="form-group">
+                    <div class="label-row">
+                      <label for="diag-turbidity">Turbidity (NTU)</label>
+                      <span class="range-val" id="diag-turbidity-val">0.8</span>
+                    </div>
+                    <input type="range" id="diag-turbidity" min="0.1" max="10.0" step="0.1" value="0.8">
+                    <span class="input-info">WHO Standard: &lt; 1.0 NTU</span>
+                  </div>
+                </div>
+
+                <div class="dropdowns-grid">
+                  <div class="form-group">
+                    <label for="diag-lead">Heavy Metals Presence</label>
+                    <select id="diag-lead">
+                      <option value="0">Absent (Satisfactory)</option>
+                      <option value="1">Detected (Hazardous)</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="diag-ecoli">E. Coli Pathogens</label>
+                    <select id="diag-ecoli">
+                      <option value="0">Absent (Satisfactory)</option>
+                      <option value="1">Detected (Hazardous)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <button class="primary-btn" id="run-diagnostic-btn">
+                  <i class="fas fa-microchip"></i> Run AI Quality Diagnostic
+                </button>
+              </div>
+
+            </div>
+
+            <!-- Diagnostics Right Panel -->
+            <div class="glass-card result-panel">
+              <h3 class="card-title"><i class="fas fa-square-poll-vertical"></i> Diagnostic Report</h3>
+              
+              <!-- Results Active state -->
+              <div class="diagnostic-result-card" id="diagnostic-result-card">
+                <div class="status-badge-container">
+                  <span class="status-badge safe" id="diag-badge"><i class="fas fa-check-circle"></i> Potable (Safe)</span>
+                </div>
+
+                <div class="report-section">
+                  <h4>Anomalies & Hazards Identified</h4>
+                  <ul id="diag-reasons" class="bullet-list text-muted">
+                    <!-- Dynamically loaded -->
+                  </ul>
+                </div>
+
+                <div class="report-section">
+                  <h4>Suggested Treatment Protocols</h4>
+                  <ul id="diag-steps" class="bullet-list text-green">
+                    <!-- Dynamically loaded -->
+                  </ul>
+                </div>
+
+                <!-- Trace Panel -->
+                <div class="trace-wrapper">
+                  <h4>IBM Granite System Prompt Execution Trace</h4>
+                  <p class="trace-desc">Visualizes how inputs map into structured prompt templates for model analysis.</p>
+                  <div class="trace-block">
+                    <div class="trace-header">
+                      <span>Granite Template Ingested</span>
+                      <span class="pill">granite-prompt-v2</span>
+                    </div>
+                    <pre class="trace-body" id="diag-prompt-trace"></pre>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Unopened placeholder -->
+              <div id="diag-placeholder" class="placeholder-box">
+                <i class="fas fa-flask-vial placeholder-icon"></i>
+                <p>Modify inputs and press the Diagnostic trigger to generate automated reports and prompt execution traces.</p>
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+
+        <!-- 3. USAGE OPTIMIZER PANEL -->
+        <section id="footprint-tab" class="tab-content">
+          
+          <div class="welcome-banner text-green">
+            <div class="banner-body">
+              <h3>Household Water Footprint Optimizer</h3>
+              <p>Benchmark daily water footprint parameters, identify household inefficiencies, and retrieve immediate conservation tips to minimize daily ecological impacts.</p>
+            </div>
+          </div>
+
+          <div class="grid-main-sidebar">
             
-            <div style="display: flex; flex-direction: column; gap: 0.5rem;">
-              <button class="quick-log-btn" data-action="Shortened shower by 3 minutes" data-liters="30">
-                <span><i class="fas fa-shower"></i> Shortened shower (saves 3 mins)</span>
-                <span class="liters">+30L</span>
-              </button>
-              <button class="quick-log-btn" data-action="Fixed a leaking toilet/faucet" data-liters="20">
-                <span><i class="fas fa-wrench"></i> Fixed small dripping leak</span>
-                <span class="liters">+20L</span>
-              </button>
-              <button class="quick-log-btn" data-action="Recycled graywater for toilet flush" data-liters="25">
-                <span><i class="fas fa-recycle"></i> Reused graywater for flushing</span>
-                <span class="liters">+25L</span>
-              </button>
-              <button class="quick-log-btn" data-action="Harvested rainwater for gardens" data-liters="50">
-                <span><i class="fas fa-cloud-rain"></i> Used rainwater for gardening</span>
-                <span class="liters">+50L</span>
-              </button>
+            <!-- Left panel inputs -->
+            <div class="glass-card">
+              <h3 class="card-title"><i class="fas fa-list-check"></i> Household Consumption Audit</h3>
+              
+              <div class="form-section">
+                
+                <div class="form-group">
+                  <div class="label-row">
+                    <label for="foot-showerTime">Daily Shower Duration (Minutes / person)</label>
+                    <span class="range-val" id="foot-showerTime-val">8</span>
+                  </div>
+                  <input type="range" id="foot-showerTime" min="2" max="25" value="8">
+                  <span class="input-info">Optimal Target: &le; 5 minutes</span>
+                </div>
+
+                <div class="form-group">
+                  <div class="label-row">
+                    <label for="foot-drippingTaps">Dripping Washers / Leaking Outlets</label>
+                    <span class="range-val" id="foot-drippingTaps-val">1</span>
+                  </div>
+                  <input type="range" id="foot-drippingTaps" min="0" max="6" value="1">
+                  <span class="input-info">A standard leak drains approximately 20 liters daily.</span>
+                </div>
+
+                <div class="form-group">
+                  <div class="label-row">
+                    <label for="foot-gardenWatering">Garden Hose Irrigation (Minutes / day)</label>
+                    <span class="range-val" id="foot-gardenWatering-val">15</span>
+                  </div>
+                  <input type="range" id="foot-gardenWatering" min="0" max="60" step="5" value="15">
+                  <span class="input-info">Consumes ~12 liters per minute. Recycled graywater is highly recommended.</span>
+                </div>
+
+                <div class="grid-2">
+                  <div class="form-group">
+                    <label for="foot-laundryLoads">Laundry Loads (Per week)</label>
+                    <input type="number" id="foot-laundryLoads" min="0" max="15" value="3">
+                    <span class="input-info">A standard load consumes ~80 Liters</span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="foot-flushType">Flushing Infrastructure</label>
+                    <select id="foot-flushType">
+                      <option value="standard">Standard Single Flush (~9L)</option>
+                      <option value="dual">Efficient Dual Flush (~3/6L)</option>
+                    </select>
+                    <span class="input-info">Eco Dual systems save up to 20L per day.</span>
+                  </div>
+                </div>
+
+              </div>
             </div>
 
-            <!-- Slide 2 Target Demographics -->
-            <h3 class="card-title" style="margin-top: 2rem;"><i class="fas fa-users"></i> Target User Segments (Slide 2 Focus)</h3>
-            <div class="accent-card">
-              <strong>Rural Families</strong>
-              <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Relying on groundwater wells prone to agricultural chemical runoff.</p>
-            </div>
-            <div class="accent-card">
-              <strong>Urban Apartments</strong>
-              <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Using overhead tanks prone to microbial growth and sediment turbidity.</p>
-            </div>
-            <div class="accent-card">
-              <strong>Household Consumers</strong>
-              <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.25rem;">Lacking active awareness of daily water consumption waste.</p>
-            </div>
-          </div>
-        </div>
+            <!-- Right panel calculations & recommendations -->
+            <div class="glass-card">
+              <h3 class="card-title"><i class="fas fa-square-poll-horizontal"></i> Optimization Analysis</h3>
+              
+              <div class="footprint-total">
+                <span class="total-label">Daily Household Footprint</span>
+                <div class="total-val text-blue" id="foot-total-val">0 L/day</div>
+              </div>
 
-        <!-- Dashboard Right: Tank Level & Activity Log Feed -->
-        <div style="display: flex; flex-direction: column; gap: 2rem;">
-          <div class="glass-card" style="text-align: center;">
-            <h3 class="card-title">Conservation Level</h3>
-            <div class="water-tank">
-              <div class="water" id="water-level"></div>
+              <div class="benchmarks-wrapper">
+                <h4>Comparative Benchmarks</h4>
+                
+                <div class="bar-chart">
+                  <div class="bar-row">
+                    <div class="bar-label-row">
+                      <span>Your Household Usage</span>
+                      <span id="bar-user-val">0 L/day</span>
+                    </div>
+                    <div class="bar-container">
+                      <div class="bar-fill" id="bar-user"></div>
+                    </div>
+                  </div>
+                  
+                  <div class="bar-row">
+                    <div class="bar-label-row">
+                      <span>National Urban Benchmark</span>
+                      <span>135 L/day</span>
+                    </div>
+                    <div class="bar-container">
+                      <div class="bar-fill bar-nat"></div>
+                    </div>
+                  </div>
+
+                  <div class="bar-row">
+                    <div class="bar-label-row">
+                      <span>WHO Basic Survival Limit</span>
+                      <span>50 L/day</span>
+                    </div>
+                    <div class="bar-container">
+                      <div class="bar-fill bar-who"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="foot-warning-text" class="alert-box">
+                  <!-- Dynamic alert text -->
+                </div>
+
+                <div class="recommendations-box">
+                  <h4><i class="fas fa-lightbulb text-amber"></i> Actionable Saving Guidelines</h4>
+                  <ul id="foot-recommendations" class="recs-list">
+                    <!-- Dynamic recs loaded here -->
+                  </ul>
+                </div>
+              </div>
+
             </div>
-            <p style="font-size: 0.8rem; color: var(--text-muted);">
-              Virtual conservation reservoir. Keeps rising as community actions are logged!
-            </p>
-          </div>
 
-          <div class="glass-card">
-            <h3 class="card-title">Recent Activity Feed</h3>
-            <div class="log-list" id="log-list">
-              <!-- Logs loaded dynamically -->
-            </div>
           </div>
-        </div>
-      </div>
+        </section>
 
-      <!-- PowerPoint Slide Deck Integration Card -->
-      <div class="glass-card" style="margin-top: 2rem;">
-        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
-          <div>
-            <h3 class="card-title" style="border: none; padding: 0; margin: 0; display: flex; align-items: center; gap: 0.75rem;">
-              <i class="fas fa-file-powerpoint" style="color: #d24726; font-size: 1.6rem;"></i> AquaSmart-AI.pptx
-            </h3>
-            <p class="card-description" style="margin: 0.35rem 0 0 0; font-size: 0.9rem;">
-              Your official, completed **1M1B AI for Sustainability** project presentation slide deck.
-            </p>
-          </div>
-          <div>
-            <a href="AquaSmart-AI.pptx" target="_blank" class="primary-btn" style="width: auto; text-decoration: none; padding: 0.75rem 1.5rem; display: inline-flex; align-items: center; gap: 0.5rem;">
-              <i class="fas fa-file-powerpoint"></i> Open Project Presentation (PPTX)
-            </a>
-          </div>
-        </div>
-
-        <div style="margin-top: 1.75rem; background: var(--bg-base); padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
-          <h4 style="font-family: var(--font-heading); font-size: 1.1rem; margin-bottom: 1rem; color: var(--text-highlight); display: flex; align-items: center; gap: 0.5rem;">
-            <i class="fas fa-list-ol" style="color: var(--accent-gold);"></i> Project PPT Slides Agenda (Slides 1-10)
-          </h4>
+        <!-- 4. RAG POLICY PANEL -->
+        <section id="rag-tab" class="tab-content">
           
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem;">
-            <div class="accent-card" style="margin: 0; padding: 0.85rem; background-color: var(--bg-surface);">
-              <strong>Slide 1: Title & Identity</strong>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.25rem;">Rebekkha & Sabareesh G, SDG 6 focus targets.</p>
-            </div>
-            <div class="accent-card" style="margin: 0; padding: 0.85rem; background-color: var(--bg-surface);">
-              <strong>Slide 2: Problem Statement</strong>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.25rem;">Target users (Rural, Urban, Household) and gaps.</p>
-            </div>
-            <div class="accent-card" style="margin: 0; padding: 0.85rem; background-color: var(--bg-surface);">
-              <strong>Slide 3: AI Solution Overview</strong>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.25rem;">AI Diagnostics, RAG Search, and Footprint Optimizer.</p>
-            </div>
-            <div class="accent-card" style="margin: 0; padding: 0.85rem; background-color: var(--bg-surface);">
-              <strong>Slide 4: Prototype Diagnostics</strong>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.25rem;">Mock water test values and Granite prompt template.</p>
-            </div>
-            <div class="accent-card" style="margin: 0; padding: 0.85rem; background-color: var(--bg-surface);">
-              <strong>Slide 5: Footprint Optimizer</strong>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.25rem;">Household water metrics vs WHO baselines.</p>
-            </div>
-            <div class="accent-card" style="margin: 0; padding: 0.85rem; background-color: var(--bg-surface);">
-              <strong>Slide 6: RAG Workflows</strong>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.25rem;">Context chunks extraction and system prompt traces.</p>
-            </div>
-            <div class="accent-card" style="margin: 0; padding: 0.85rem; background-color: var(--bg-surface);">
-              <strong>Slide 7: Responsible AI</strong>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.25rem;">Fairness, Transparency, Privacy, and safety rules.</p>
-            </div>
-            <div class="accent-card" style="margin: 0; padding: 0.85rem; background-color: var(--bg-surface);">
-              <strong>Slide 8: Expected Impact</strong>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.25rem;">Environmental, social, and economic sustainability metrics.</p>
-            </div>
-            <div class="accent-card" style="margin: 0; padding: 0.85rem; background-color: var(--bg-surface);">
-              <strong>Slide 9: Implementation Roadmap</strong>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.25rem;">Phased timeline checklist from Month 1 to Month 12+.</p>
-            </div>
-            <div class="accent-card" style="margin: 0; padding: 0.85rem; background-color: var(--bg-surface);">
-              <strong>Slide 10: Call to Action</strong>
-              <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.25rem;">Pilot programs, scaling opportunities, and partnerships.</p>
-            </div>
-          </div>
-        </div>
-      </div> <!-- Closes slide-body -->
-      <div class="slide-footer">
-        <span>1M1B • IBM SkillsBuild Internship Project</span>
-        <div class="slide-nav-controls">
-          <button class="slide-nav-arrow prev-slide" disabled><i class="fas fa-chevron-left"></i></button>
-          <span>Slide 1 / 5</span>
-          <button class="slide-nav-arrow next-slide" data-next="diagnostics"><i class="fas fa-chevron-right"></i></button>
-        </div>
-        <span>SDG 6: Clean Water & Sanitation</span>
-      </div>
-    </section>
-
-    <!-- 2. DIAGNOSTICS VIEWPORT -->
-    <section id="diagnostics-tab" class="tab-content slide-page">
-      <div class="slide-header">
-        <h2 class="slide-title">AI Water Quality Diagnostic Simulator</h2>
-        <span class="slide-subtitle">Slide 2: AI Diagnostics</span>
-      </div>
-      <div class="slide-body">
-        <div class="grid-main-sidebar">
-        <!-- Diagnostics Left: Input controls -->
-        <div class="glass-card" style="padding: 1.5rem;">
-          <p class="card-description" style="margin-bottom: 1rem; font-size: 0.85rem;">
-            Select a preset or adjust sliders to simulate water testing. Inputs are processed through a structured template representing an IBM Granite model.
-          </p>
-
-          <div class="grid-2" style="gap: 1rem; margin-bottom: 1rem;">
-            <div>
-              <label style="margin-bottom: 0.25rem; font-size: 0.8rem;">Quick Presets</label>
-              <div class="preset-grid" style="grid-template-columns: 1fr; gap: 0.35rem; margin-bottom: 0;">
-                <button class="preset-btn active" data-preset="clean" style="padding: 0.4rem; font-size: 0.75rem;">Clean Drinking</button>
-                <button class="preset-btn" data-preset="municipal_turbid" style="padding: 0.4rem; font-size: 0.75rem;">Turbid Tap</button>
-                <button class="preset-btn" data-preset="industrial_acid" style="padding: 0.4rem; font-size: 0.75rem;">Industrial Acid</button>
-                <button class="preset-btn" data-preset="rural_well" style="padding: 0.4rem; font-size: 0.75rem;">Rural Well</button>
-              </div>
-            </div>
-            <div>
-              <label style="margin-bottom: 0.25rem; font-size: 0.8rem;">Multimodal Color</label>
-              <div class="image-options" style="margin-top: 0.25rem; gap: 0.5rem; justify-content: flex-start; flex-wrap: wrap;">
-                <div style="text-align: center;">
-                  <div class="image-sample active" data-sample="clean" style="background-image: linear-gradient(135deg, #a5d6ff, #58a6ff); width: 44px; height: 44px;"></div>
-                  <span style="font-size: 0.6rem; color: var(--text-muted);">Clear</span>
-                </div>
-                <div style="text-align: center;">
-                  <div class="image-sample" data-sample="municipal_turbid" style="background-image: linear-gradient(135deg, #e3b341, #8d6e1d); width: 44px; height: 44px;"></div>
-                  <span style="font-size: 0.6rem; color: var(--text-muted);">Turbid</span>
-                </div>
-                <div style="text-align: center;">
-                  <div class="image-sample" data-sample="industrial_acid" style="background-image: linear-gradient(135deg, #ff7b72, #bd2c00); width: 44px; height: 44px;"></div>
-                  <span style="font-size: 0.6rem; color: var(--text-muted);">Acidic</span>
-                </div>
-                <div style="text-align: center;">
-                  <div class="image-sample" data-sample="rural_well" style="background-image: linear-gradient(135deg, #a5d6ff, #8d6e1d); width: 44px; height: 44px;"></div>
-                  <span style="font-size: 0.6rem; color: var(--text-muted);">Well</span>
-                </div>
-              </div>
+          <div class="welcome-banner text-amber">
+            <div class="banner-body">
+              <h3>Retrieval-Augmented Generation (RAG) Policy Search</h3>
+              <p>Explore water preservation laws, rainwater harvesting rules, and recycled graywater criteria. This dashboard maps search vectors to local databases and prompts LLM answers using actual references.</p>
             </div>
           </div>
 
-          <h3 class="card-title" style="margin-top: 0; margin-bottom: 0.75rem; font-size: 1rem; padding-bottom: 0.25rem;">Parameters & Metrics</h3>
-          
-          <div class="grid-2" style="gap: 1rem; margin-bottom: 0.75rem;">
-            <div class="form-group" style="margin-bottom: 0;">
-              <label for="diag-ph" style="font-size: 0.8rem; margin-bottom: 0.25rem;">pH Level</label>
-              <div class="range-container">
-                <input type="range" id="diag-ph" min="3.0" max="11.0" step="0.1" value="7.2">
-                <span class="range-val" id="diag-ph-val" style="font-size: 0.95rem; min-width: auto;">7.2</span>
-              </div>
-              <span style="font-size: 0.65rem; color: var(--text-muted); display: block;">WHO: 6.5 - 8.5</span>
-            </div>
-
-            <div class="form-group" style="margin-bottom: 0;">
-              <label for="diag-turbidity" style="font-size: 0.8rem; margin-bottom: 0.25rem;">Turbidity (NTU)</label>
-              <div class="range-container">
-                <input type="range" id="diag-turbidity" min="0.1" max="10.0" step="0.1" value="0.8">
-                <span class="range-val" id="diag-turbidity-val" style="font-size: 0.95rem; min-width: auto;">0.8</span>
-              </div>
-              <span style="font-size: 0.65rem; color: var(--text-muted); display: block;">WHO: &lt; 1.0 NTU</span>
-            </div>
-          </div>
-
-          <div class="grid-2" style="gap: 1rem; margin-bottom: 1rem;">
-            <div class="form-group" style="margin-bottom: 0;">
-              <label for="diag-lead" style="font-size: 0.8rem; margin-bottom: 0.25rem;">Heavy Metals</label>
-              <select id="diag-lead" style="padding: 0.5rem; font-size: 0.85rem;">
-                <option value="0">Absent</option>
-                <option value="1">Detected</option>
-              </select>
-            </div>
-            <div class="form-group" style="margin-bottom: 0;">
-              <label for="diag-ecoli" style="font-size: 0.8rem; margin-bottom: 0.25rem;">E. Coli Bacteria</label>
-              <select id="diag-ecoli" style="padding: 0.5rem; font-size: 0.85rem;">
-                <option value="0">Absent</option>
-                <option value="1">Detected</option>
-              </select>
-            </div>
-          </div>
-
-          <button class="primary-btn" id="run-diagnostic-btn" style="padding: 0.75rem 1rem; font-size: 0.9rem;">
-            <i class="fas fa-microchip"></i> Run AI Quality Diagnostic
-          </button>
-        </div>
-
-        <!-- Diagnostics Right: Results & Prompts Visual trace -->
-        <div class="glass-card">
-          <h3 class="card-title"><i class="fas fa-square-poll-vertical"></i> AI Analysis Report</h3>
-          
-          <div class="diagnostic-result-card" id="diagnostic-result-card">
-            <div class="status-badge-container">
-              <span class="status-badge safe" id="diag-badge"><i class="fas fa-check-circle"></i> Potable (Safe)</span>
-            </div>
-
-            <div style="margin-bottom: 1.5rem;">
-              <h4 style="font-size: 0.95rem; font-weight:600; margin-bottom: 0.25rem; color: var(--text-highlight);">Anomalies & Hazards Identified</h4>
-              <ul id="diag-reasons" style="padding-left: 1.25rem; font-size: 0.9rem; color: var(--text-muted);">
-                <!-- Loaded dynamically -->
-              </ul>
-            </div>
-
-            <div style="margin-bottom: 1.5rem;">
-              <h4 style="font-size: 0.95rem; font-weight:600; margin-bottom: 0.25rem; color: var(--text-highlight);">Suggested Purification Protocols</h4>
-              <ul id="diag-steps" style="padding-left: 1.25rem; font-size: 0.9rem; color: var(--secondary);">
-                <!-- Loaded dynamically -->
-              </ul>
-            </div>
-
-            <!-- Trace Panel to show parameters in prompts -->
-            <div style="margin-top: 2rem;">
-              <h4 style="font-size: 0.95rem; font-weight:600; color: var(--text-highlight);">IBM Granite System Prompt Execution Trace</h4>
-              <p class="card-description" style="font-size: 0.75rem; margin-bottom: 0.5rem;">
-                See how variables map into templates for model generation.
-              </p>
-              <div class="trace-block">
-                <div class="trace-header">
-                  <span>Structured Template Injected</span>
-                  <span class="pill">llama-prompt-v2</span>
-                </div>
-                <div class="trace-body" id="diag-prompt-trace">
-                  <!-- Generated code output -->
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Unopened placeholder -->
-          <div id="diag-placeholder" style="text-align: center; padding: 4rem 2rem; color: var(--text-muted);">
-            <i class="fas fa-flask-vial" style="font-size: 3rem; margin-bottom: 1rem; opacity: 0.5;"></i>
-            <p>Select inputs and trigger the AI Diagnostic button to render analysis results and engineering traces.</p>
-          </div>
-        </div> <!-- Closes glass-card right -->
-      </div> <!-- Closes grid-main-sidebar -->
-      </div> <!-- Closes slide-body -->
-      <div class="slide-footer">
-        <span>1M1B • IBM SkillsBuild Internship Project</span>
-        <div class="slide-nav-controls">
-          <button class="slide-nav-arrow prev-slide" data-prev="dashboard"><i class="fas fa-chevron-left"></i></button>
-          <span>Slide 2 / 5</span>
-          <button class="slide-nav-arrow next-slide" data-next="footprint"><i class="fas fa-chevron-right"></i></button>
-        </div>
-        <span>SDG 6: Clean Water & Sanitation</span>
-      </div>
-    </section>
-
-    <!-- 3. FOOTPRINT VIEWPORT -->
-    <section id="footprint-tab" class="tab-content slide-page">
-      <div class="slide-header">
-        <h2 class="slide-title">Household Water Footprint & Optimizations</h2>
-        <span class="slide-subtitle">Slide 3: Footprint Optimizer</span>
-      </div>
-      <div class="slide-body">
-        <div class="grid-main-sidebar">
-        <!-- Footprint Left: Questionnaire inputs -->
-        <div class="glass-card">
-          <p class="card-description">
-            Evaluate your household's daily consumption baseline to identify leaks, inefficiencies, and generate personalized optimization recommendations.
-          </p>
-
-          <div class="form-group">
-            <label for="foot-showerTime">Daily Shower Duration (Minutes per person)</label>
-            <div class="range-container">
-              <input type="range" id="foot-showerTime" min="2" max="25" value="8">
-              <span class="range-val" id="foot-showerTime-val">8</span>
-            </div>
-            <span style="font-size: 0.75rem; color: var(--text-muted);">Conservation Target: ≤ 5 minutes</span>
-          </div>
-
-          <div class="form-group">
-            <label for="foot-drippingTaps">Dripping Washers/Leaks in Household</label>
-            <div class="range-container">
-              <input type="range" id="foot-drippingTaps" min="0" max="6" value="1">
-              <span class="range-val" id="foot-drippingTaps-val">1</span>
-            </div>
-            <span style="font-size: 0.75rem; color: var(--text-muted);">A standard slow leak loses 20 liters per day.</span>
-          </div>
-
-          <div class="form-group">
-            <label for="foot-gardenWatering">Garden Hose Watering (Minutes per day)</label>
-            <div class="range-container">
-              <input type="range" id="foot-gardenWatering" min="0" max="60" step="5" value="15">
-              <span class="range-val" id="foot-gardenWatering-val">15</span>
-            </div>
-            <span style="font-size: 0.75rem; color: var(--text-muted);">Uses ~12 liters per minute. Reusing filtered graywater is recommended.</span>
-          </div>
-
-          <div class="grid-2" style="gap: 1.5rem; margin-top: 1rem;">
-            <div class="form-group">
-              <label for="foot-laundryLoads">Laundry Loads per Week</label>
-              <input type="number" id="foot-laundryLoads" min="0" max="15" value="3">
-              <span style="font-size: 0.75rem; color: var(--text-muted); display: block; margin-top: 0.25rem;">Standard load consumes ~80 Liters</span>
-            </div>
+          <div class="rag-layout">
             
-            <div class="form-group">
-              <label for="foot-flushType">Toilet Flush Infrastructure</label>
-              <select id="foot-flushType">
-                <option value="standard">Standard Single Flush (~9L/flush)</option>
-                <option value="dual">Eco Dual Flush (~3L / 6L)</option>
-              </select>
-              <span style="font-size: 0.75rem; color: var(--text-muted); display: block; margin-top: 0.25rem;">Saves up to 20L per person daily</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Footprint Right: Real-time graphic bars and advice -->
-        <div class="glass-card">
-          <h3 class="card-title">Footprint Consumption Analysis</h3>
-          
-          <div style="text-align: center; margin-bottom: 2rem;">
-            <span style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px;">Daily Water Footprint</span>
-            <div id="foot-total-val" style="font-size: 3rem; font-weight: 800; font-family: var(--font-heading); color: var(--primary); line-height: 1.1; margin-top: 0.25rem;">
-              0 L/day
-            </div>
-          </div>
-
-          <h3 class="card-title" style="font-size: 1.05rem; border: none; padding: 0;">Comparative Benchmarks</h3>
-          
-          <div class="bar-chart">
-            <div class="bar-row">
-              <div class="bar-label-row">
-                <span>Your Household Usage</span>
-                <span id="bar-user-val" style="font-weight: 600;">0 L/day</span>
-              </div>
-              <div class="bar-container">
-                <div class="bar-fill" id="bar-user" style="width: 0%;"></div>
-              </div>
-            </div>
-            
-            <div class="bar-row">
-              <div class="bar-label-row">
-                <span>National Urban Baseline</span>
-                <span>135 L/day</span>
-              </div>
-              <div class="bar-container">
-                <div class="bar-fill" id="bar-nat" style="width: 45%; background: var(--text-muted);"></div>
-              </div>
-            </div>
-
-            <div class="bar-row">
-              <div class="bar-label-row">
-                <span>WHO Survival Minimum</span>
-                <span>50 L/day</span>
-              </div>
-              <div class="bar-container">
-                <div class="bar-fill" id="bar-who" style="width: 17%; background: rgba(255,255,255,0.2);"></div>
-              </div>
-            </div>
-          </div>
-
-          <div id="foot-warning-text" class="alert-warning-card" style="margin-bottom: 1.5rem;">
-            <!-- Rendered dynamically -->
-          </div>
-
-          <h3 class="card-title" style="font-size: 1.1rem; margin-top: 1rem;"><i class="fas fa-lightbulb" style="color: var(--warning);"></i> Personalized Optimization Advice</h3>
-          <ul id="foot-recommendations" style="list-style: none; padding: 0; font-size: 0.9rem;">
-            <!-- Recommendations loaded dynamically -->
-          </ul>
-        </div> <!-- Closes glass-card right -->
-      </div> <!-- Closes grid-main-sidebar -->
-      </div> <!-- Closes slide-body -->
-      <div class="slide-footer">
-        <span>1M1B • IBM SkillsBuild Internship Project</span>
-        <div class="slide-nav-controls">
-          <button class="slide-nav-arrow prev-slide" data-prev="diagnostics"><i class="fas fa-chevron-left"></i></button>
-          <span>Slide 3 / 5</span>
-          <button class="slide-nav-arrow next-slide" data-next="rag"><i class="fas fa-chevron-right"></i></button>
-        </div>
-        <span>SDG 6: Clean Water & Sanitation</span>
-      </div>
-    </section>
-
-    <!-- 4. RAG VIEWPORT -->
-    <section id="rag-tab" class="tab-content slide-page">
-      <div class="slide-header">
-        <h2 class="slide-title">Retrieval-Augmented Generation (RAG) Policy Search</h2>
-        <span class="slide-subtitle">Slide 4: Prompt & RAG Workflows</span>
-      </div>
-      <div class="slide-body">
-        <p class="card-description">
-        Demonstrate how a **RAG pipeline** works by searching a local database of guidelines and policies. The system simulates embedding queries, matching indices, extracting relevant text chunks, and compiling them into the model instructions.
-      </p>
-
-      <div class="rag-layout">
-        <!-- RAG Left: Policy database and search inputs -->
-        <div>
-          <div class="glass-card" style="margin-bottom: 1.5rem;">
-            <h3 class="card-title">Pose Policy Query</h3>
-            <p class="card-description" style="font-size: 0.85rem; margin-bottom: 1rem;">
-              Ask a question about drinking water regulations, graywater recycling, or rainwater harvesting standards:
-            </p>
-            
-            <div style="display: flex; gap: 0.5rem; margin-bottom: 1.5rem;">
-              <input type="text" id="rag-search-input" placeholder="e.g. How standard is rainwater harvesting? What is the pH guideline?" value="What is the pH guideline for drinking water?">
-              <button class="primary-btn" id="rag-search-btn" style="width: auto; padding: 0 1.5rem;">
-                <i class="fas fa-search"></i> Query
-              </button>
-            </div>
-
-            <!-- Dynamic trace execution logs -->
-            <div id="rag-trace-section" style="display: none;">
-              <h4 style="font-size: 0.9rem; font-weight: 600; color: var(--text-highlight); margin-bottom: 0.75rem;">RAG Retrieval Pipeline Steps</h4>
-              <div class="retrieval-animation-container">
-                <div class="retrieval-step" id="r-step-1">
-                  <div class="retrieval-step-icon"><i class="fas fa-keyboard"></i></div>
-                  <div>Step 1: Embedding query input...</div>
+            <!-- RAG Query & Pipeline -->
+            <div class="rag-col">
+              <div class="glass-card">
+                <h3 class="card-title"><i class="fas fa-magnifying-glass"></i> Policy Semantic Query</h3>
+                <p class="card-description">Query drinking safety laws, irrigation policies, or graywater treatment guidelines:</p>
+                
+                <div class="search-box">
+                  <input type="text" id="rag-search-input" placeholder="e.g., pH target limits? graywater regulations?" value="What is the pH guideline for drinking water?">
+                  <button class="primary-btn" id="rag-search-btn">
+                    <i class="fas fa-search"></i>
+                  </button>
                 </div>
-                <div class="retrieval-step" id="r-step-2">
-                  <div class="retrieval-step-icon"><i class="fas fa-database"></i></div>
-                  <div>Step 2: Searching vector index workspace...</div>
+
+                <!-- Pipeline Trace -->
+                <div id="rag-trace-section" class="rag-pipeline-wrapper" style="display: none;">
+                  <h4>RAG Vector Pipeline Sequence</h4>
+                  <div class="retrieval-steps">
+                    <div class="retrieval-step" id="r-step-1">
+                      <div class="retrieval-step-icon"><i class="fas fa-font"></i></div>
+                      <div class="step-text">Embedding text query coordinates...</div>
+                    </div>
+                    <div class="retrieval-step" id="r-step-2">
+                      <div class="retrieval-step-icon"><i class="fas fa-compass"></i></div>
+                      <div class="step-text">Querying index workspace...</div>
+                    </div>
+                    <div class="retrieval-step" id="r-step-3">
+                      <div class="retrieval-step-icon"><i class="fas fa-file-invoice"></i></div>
+                      <div class="step-text">Extracting best matching document chunks...</div>
+                    </div>
+                    <div class="retrieval-step" id="r-step-4">
+                      <div class="retrieval-step-icon"><i class="fas fa-network-wired"></i></div>
+                      <div class="step-text">Feeding context to Granite system instructions...</div>
+                    </div>
+                  </div>
                 </div>
-                <div class="retrieval-step" id="r-step-3">
-                  <div class="retrieval-step-icon"><i class="fas fa-file-invoice"></i></div>
-                  <div>Step 3: Extracting matched document chunks...</div>
-                </div>
-                <div class="retrieval-step" id="r-step-4">
-                  <div class="retrieval-step-icon"><i class="fas fa-network-wired"></i></div>
-                  <div>Step 4: Feeding context to Granite instruction prompt...</div>
+              </div>
+
+              <!-- Database library -->
+              <div class="glass-card">
+                <h3 class="card-title"><i class="fas fa-database"></i> Verified Knowledge Base (policies.json)</h3>
+                <p class="card-description">Local database of standards matched by vector search calculations:</p>
+                <div id="rag-db-list" class="db-scroll-list">
+                  <!-- Dynamically loaded -->
                 </div>
               </div>
             </div>
-          </div>
 
-          <!-- RAG Policy Database list -->
-          <div class="glass-card">
-            <h3 class="card-title">Verified Water Knowledge Database</h3>
-            <p class="card-description" style="font-size: 0.85rem; margin-bottom: 1rem;">
-              This dataset is indexed and parsed by the RAG simulator (policies.json).
-            </p>
-            <div id="rag-db-list" style="max-height: 400px; overflow-y: auto;">
-              <!-- Policies populated dynamically -->
-            </div>
-          </div>
-        </div>
+            <!-- RAG Synthesis Output -->
+            <div class="glass-card rag-synthesis-card">
+              <h3 class="card-title"><i class="fas fa-brain"></i> Synthesized AI Response</h3>
+              
+              <div id="rag-result-box" style="display: none;">
+                <div id="rag-answer-content" class="ai-speech-bubble">
+                  <!-- Response typed out here -->
+                </div>
 
-        <!-- RAG Right: Output synthesis and template code -->
-        <div class="glass-card" style="display: flex; flex-direction: column;">
-          <h3 class="card-title"><i class="fas fa-brain"></i> Synthesized AI Response</h3>
-          
-          <div id="rag-result-box" style="display: none; flex: 1;">
-            <div id="rag-answer-content" style="background: rgba(255, 255, 255, 0.02); border: 1px solid var(--border-color); padding: 1.25rem; border-radius: var(--radius-md); font-size: 0.95rem; line-height: 1.5; color: var(--text-main); margin-bottom: 1.5rem;">
-              <!-- Generated HTML answer goes here -->
-            </div>
-
-            <h4 style="font-size: 0.9rem; font-weight: 600; color: var(--text-highlight); margin-bottom: 0.5rem;">Context-Injected System Prompt</h4>
-            <div class="trace-block">
-              <div class="trace-header">
-                <span>Granite Prompt Buffer</span>
-                <span class="pill">RAG-System-v1</span>
+                <div class="trace-wrapper">
+                  <h4>Context-Injected LLM Prompt Details</h4>
+                  <div class="trace-block">
+                    <div class="trace-header">
+                      <span>Granite System Prompt Buffer</span>
+                      <span class="pill">RAG-System-v1</span>
+                    </div>
+                    <pre class="trace-body prompt-trace" id="rag-prompt-content"></pre>
+                  </div>
+                </div>
               </div>
-              <div class="trace-body" id="rag-prompt-content" style="font-size: 0.8rem; max-height: 300px; color: #a5d6ff;">
-                <!-- Full injected template goes here -->
+
+              <div id="rag-placeholder" class="placeholder-box">
+                <i class="fas fa-bezier-curve placeholder-icon"></i>
+                <p>Input a semantic query to view step-by-step vector matches and synthesized model responses.</p>
               </div>
             </div>
-          </div>
 
-          <div id="rag-placeholder" style="text-align: center; padding: 6rem 2rem; color: var(--text-muted); margin: auto;">
-            <i class="fas fa-bezier-curve" style="font-size: 3rem; margin-bottom: 1rem; opacity: 0.4;"></i>
-            <p>Input a query on the left to see the step-by-step vector matching and synthesized output.</p>
           </div>
-        </div> <!-- Closes glass-card right column -->
-      </div> <!-- Closes rag-layout -->
-      </div> <!-- Closes slide-body -->
-      <div class="slide-footer">
-        <span>1M1B • IBM SkillsBuild Internship Project</span>
-        <div class="slide-nav-controls">
-          <button class="slide-nav-arrow prev-slide" data-prev="footprint"><i class="fas fa-chevron-left"></i></button>
-          <span>Slide 4 / 5</span>
-          <button class="slide-nav-arrow next-slide" data-next="workspace"><i class="fas fa-chevron-right"></i></button>
-        </div>
-        <span>SDG 6: Clean Water & Sanitation</span>
+        </section>
+
       </div>
-    </section>
 
-    <!-- 5. DELIVERABLES BUILDER VIEWPORT -->
-    <section id="workspace-tab" class="tab-content slide-page">
-      <div class="slide-header">
-        <h2 class="slide-title">Internship Presentation Workspace & PPT Exporter</h2>
-        <span class="slide-subtitle">Slide 5: Deliverables Exporter</span>
-      </div>
-      <div class="slide-body">
-        <p class="card-description">
-        Enter details about your local project scenario below. AquaSmart AI compiles your personal details, diagnostic outputs, and water calculation results to build a structured markdown template containing all required slides outlined in Section 8 of the internship deliverables.
-      </p>
-
-      <div class="grid-2">
-        <!-- Workspace Left: Customization form -->
-        <div class="glass-card">
-          <h3 class="card-title">Flesh Out Your Project Meta Details</h3>
-          
-          <div class="form-group">
-            <label for="student-name">Student Name(s) / Team Names</label>
-            <input type="text" id="student-name" placeholder="e.g. John Doe & Jane Smith">
-          </div>
-
-          <div class="form-group">
-            <label for="student-college">College / Institution Name</label>
-            <input type="text" id="student-college" placeholder="e.g. National Institute of Technology">
-          </div>
-
-          <div class="form-group">
-            <label for="student-problem">Design Thinking Problem Statement (How Might We...)</label>
-            <textarea id="student-problem" rows="4" placeholder="How might we use AI to..."></textarea>
-            <span style="font-size: 0.75rem; color: var(--text-muted);">Formula: How might we use AI to [ACTION] so that [COMMUNITY/USER] can become more water sustainable?</span>
-          </div>
-
-          <h3 class="card-title" style="margin-top: 2rem;">Responsible AI Considerations Checklist</h3>
-          <p class="card-description" style="font-size: 0.85rem; margin-bottom: 1rem;">
-            Ensure compliance with mandatory Section 7 responsible AI guidelines.
-          </p>
-
-          <div class="responsible-ai-checklist">
-            <div class="rai-item">
-              <input type="checkbox" id="rai-fair" checked disabled>
-              <div class="rai-item-details">
-                <strong>Fairness (Data & Parameter Neutrality)</strong>
-                <span>Calculations are benchmarked purely on standard scientific standard standards, free from socioeconomic profiling bias.</span>
-              </div>
-            </div>
-            <div class="rai-item">
-              <input type="checkbox" id="rai-trans" checked disabled>
-              <div class="rai-item-details">
-                <strong>Transparency (Traceable Prompts & Retrieval)</strong>
-                <span>The dashboard exposes vector query matching and Granite model variables so logic is explainable to teachers and users.</span>
-              </div>
-            </div>
-            <div class="rai-item">
-              <input type="checkbox" id="rai-privacy" checked disabled>
-              <div class="rai-item-details">
-                <strong>Privacy (Local-First Architecture)</strong>
-                <span>No sensitive personal indicators, addresses, or private credentials are stored or shared. All analytics process client-side.</span>
-              </div>
-            </div>
-          </div>
+      <!-- Main Footer -->
+      <footer class="main-footer">
+        <p class="copyright">&copy; 2026 AquaSmart AI &bull; Sustainable Water Resource Planning Console</p>
+        <div class="logos-row">
+          <span>IBM SkillsBuild</span>
+          <span>1M1B Foundation</span>
+          <span>AICTE Approved</span>
         </div>
+      </footer>
 
-        <!-- Workspace Right: Export Markdown Outline -->
-        <div class="glass-card report-preview-container">
-          <button class="copy-btn" id="copy-report-btn">
-            <i class="far fa-copy"></i> Copy Outline Text
-          </button>
-          
-          <h3 class="card-title">Generated Project Slides (Section 8 Format)</h3>
-          <p class="card-description" style="font-size: 0.85rem; margin-bottom: 1rem;">
-            Copy the raw text content below directly into your PPT presentation slides or project report.
-          </p>
+    </main>
 
-          <div class="report-markdown" id="report-text">
-            <!-- Compiled markdown report text goes here -->
-          </div>
-        </div> <!-- Closes glass-card right column -->
-      </div> <!-- Closes grid-2 -->
-      </div> <!-- Closes slide-body -->
-      <div class="slide-footer">
-        <span>1M1B • IBM SkillsBuild Internship Project</span>
-        <div class="slide-nav-controls">
-          <button class="slide-nav-arrow prev-slide" data-prev="rag"><i class="fas fa-chevron-left"></i></button>
-          <span>Slide 5 / 5</span>
-          <button class="slide-nav-arrow next-slide" disabled><i class="fas fa-chevron-right"></i></button>
-        </div>
-        <span>SDG 6: Clean Water & Sanitation</span>
-      </div>
-    </section>
+  </div>
 
-  </main>
-
-  <!-- Footer Section -->
-  <footer>
-    <div>
-      <strong>AquaSmart AI Sustainability Platform</strong> • Developed for 1M1B & IBM SkillsBuild Internship Guidelines.
-    </div>
-    <div class="collaboration-logos">
-      <span>IBM SkillsBuild</span>
-      <span>1M1B Foundation</span>
-      <span>AICTE Approved</span>
-    </div>
-  </footer>
-
-  <!-- Core Javascript File -->
+  <!-- Core Scripts -->
   <script type="module" src="app.js"></script>
 </body>
 </html>
